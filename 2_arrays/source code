@@ -1,0 +1,21 @@
+//Escreva um programa que leia n nC:meros inteiros no intervalo [0,50]
+//e os armazene em um vetor estaticamente alocado com 100 posiC'C5es.
+//Preencha um segundo vetor, tambC)m alocado estaticamente,
+//apenas com os nC:meros C-mpares do primeiro vetor.
+//Imprima os dois vetores, 10 elementos por linha.
+
+#include<stdio.h>
+
+int main(){
+    
+    int vetor[10], vetimp[100], i;
+    
+    printf("Prencha o vetor com numeros inteiros: \n");
+    for(i=0;i<5;i++){
+        printf("Digite o %d do vetor: \n", i+1);
+        scanf("%d", &vetor[i]);
+    }
+    
+    printf("")
+}
+
